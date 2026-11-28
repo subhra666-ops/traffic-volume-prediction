@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Hist Gradient Boosting,268.522,464.699,0.944
+Random Forest,268.44,474.951,0.942
+Linear Regression,1550.637,1768.369,0.194
