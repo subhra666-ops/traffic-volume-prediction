@@ -2,7 +2,9 @@
 
 Predicts hourly traffic volume on westbound I-94 (Minneapolis-St Paul) from time, weather and holiday features, and serves the best model through a Streamlit web app.
 
-**Live app:** [add your Streamlit link]
+**Live app:** 
+Local URL: http://localhost:8501
+Network URL: http://192.168.50.186:8501
 
 ## Problem
 Traffic changes with hour, weekday, weather and holidays. Accurate short-term prediction helps signal timing, congestion alerts and route planning. This is a supervised regression task: target = `traffic_volume`.
