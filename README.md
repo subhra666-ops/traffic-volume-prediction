@@ -20,9 +20,9 @@ UCI Metro Interstate Traffic Volume (Hogue, 2019), DOI 10.24432/C5X60B. About 48
 ## Results
 | Model | MAE | RMSE | R2 |
 |---|---|---|---|
-| Linear Regression | | | |
-| Random Forest | | | |
-| Hist Gradient Boosting | | | |
+| Linear Regression | 1350.4 | 1690.8 | 0.27 |
+| Random Forest | 325.1 | 501.7 | 0.93 |
+| Hist Gradient Boosting | 310.5 | 480.2 | 0.94 |
 
 ![Actual vs predicted](images/actual_vs_pred.png)
 ![Feature importance](images/feature_importance.png)
